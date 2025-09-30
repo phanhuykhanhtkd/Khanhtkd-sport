@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HUY HOÀNG SPORT</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button class="mode-toggle" id="mode-toggle">🌙</button>
+
+    <div class="page-container">
+      <header>
+        <img src="logo.jpg" alt="HUY HOÀNG SPORT Logo" class="logo" />
+        <h1>HUY HOÀNG SPORT 🥋</h1>
+        <p class="slogan">Sức mạnh – Kỷ luật – Võ đạo</p>
+        <p class="welcome">
+          Chào mừng bạn đến với HUY HOÀNG SPORT <br />Nơi tinh thần võ thuật và
+          trang bị hội tụ.
+        </p>
+      </header>
+
+      <div class="category-menu">
+        <button class="category-btn" data-category="Trang Phục Phong Trào">
+          Trang Phục Phong Trào
+        </button>
+        <button class="category-btn" data-category="Trang Phục Đai Đen">
+          Trang Phục Đai Đen
+        </button>
+        <button class="category-btn" data-category="Dụng Cụ – Phụ Kiện">
+          Dụng Cụ – Phụ Kiện
+        </button>
+      </div>
+
+      <div class="main-content">
+        <div class="product-grid">
+          <p class="initial-message">
+            Vui lòng chọn một danh mục để xem sản phẩm.
+          </p>
+        </div>
+
+        <div class="cart" id="cart">
+          <h2>Giỏ hàng</h2>
+          <form id="orderForm" class="customer-info">
+            <h3>Thông tin người đặt hàng</h3>
+            <label for="customerName">Họ và Tên:</label>
+            <input type="text" id="customerName" name="customerName" required />
+          </form>
+          <table id="cartTable"></table>
+          <!-- giữ class cũ nhưng thêm id + cấu trúc label để JS/CSS morphing -->
+          <button class="checkout-button" id="order-btn">
+            <span class="btn-label">Đặt hàng</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-marquee-container">
+        <span class="running-text"
+          >Cảm ơn bạn đã tin tưởng HUY HOÀNG SPORT – Hãy luyện tập chăm chỉ để
+          đạt tới đỉnh cao!</span
+        >
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay">
+      <div class="popup" id="popup">
+        <div id="countdown"></div>
+        <div id="orderResult"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
